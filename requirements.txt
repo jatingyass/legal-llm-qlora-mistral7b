@@ -1,0 +1,48 @@
+# ── Core ML ────────────────────────────────────────────────────────────────
+torch==2.4.1
+torchvision==0.19.1
+transformers==4.46.3
+datasets==3.1.0
+tokenizers==0.20.3
+accelerate==1.1.1
+safetensors==0.4.5
+
+# ── PEFT / LoRA / QLoRA ────────────────────────────────────────────────────
+peft==0.13.2
+bitsandbytes==0.44.1        # 4-bit / 8-bit quantization (QLoRA)
+scipy==1.14.1               # Required by bitsandbytes
+
+# ── Fine-tuning ────────────────────────────────────────────────────────────
+trl==0.12.1                 # SFTTrainer, DPOTrainer, RewardTrainer
+flash-attn==2.6.3           # Optional: faster attention (requires CUDA)
+
+# ── Experiment tracking ────────────────────────────────────────────────────
+wandb==0.18.5               # Weights & Biases
+tensorboard==2.18.0
+
+# ── Evaluation ────────────────────────────────────────────────────────────
+evaluate==0.4.3
+rouge-score==0.1.2
+nltk==3.9.1
+bert-score==0.3.13
+sacrebleu==2.4.3
+
+# ── Data processing ────────────────────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+jsonlines==4.0.0
+python-dotenv==1.0.1
+
+# ── HuggingFace Hub ────────────────────────────────────────────────────────
+huggingface-hub==0.26.2
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+tqdm==4.67.1
+rich==13.9.4
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# ── Notebook ──────────────────────────────────────────────────────────────
+jupyter==1.1.1
+ipywidgets==8.1.5
