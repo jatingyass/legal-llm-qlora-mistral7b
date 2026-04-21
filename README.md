@@ -43,8 +43,8 @@ Fits in 12GB VRAM (free Colab T4)
 
 ```bash
 # 1. Setup
-git clone https://github.com/jatingyass/legal-llm-finetune
-cd legal-llm-finetune
+git clone https://github.com/jatingyass/legal-llm-qlora-mistral7b
+cd legal-llm-qlora-mistral7b
 pip install -r requirements.txt
 cp .env.example .env  # Add HF_TOKEN, WANDB_API_KEY
 
@@ -66,12 +66,12 @@ python hub/publish.py --username your-hf-username
 Open `notebooks/legal_llm_finetune.ipynb` in Colab with T4 GPU.
 All steps in one notebook — runs end to end in ~4 hours.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jatingyass/legal-llm-finetune/blob/main/notebooks/legal_llm_finetune.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jatingyass/legal-llm-qlora-mistral7b/blob/main/notebooks/legal_llm_finetune.ipynb)
 
 ## Project Structure
 
 ```
-legal-llm-finetune/
+legal-llm-qlora-mistral7b/
 ├── configs/
 │   └── training_config.py    # All hyperparameters + hardware presets
 ├── data/
@@ -108,6 +108,7 @@ Domains: Contract · Tort · Criminal · Constitutional · Corporate · IP · Em
 
 ## W&B Dashboard
 
-Training tracked at: `wandb.ai/your-username/legal-llm-finetune`
+Training tracked at: `wandb.ai/jatingyass/legal-llm-qlora-mistral7b`
 
 Tracked metrics: train/eval loss, learning rate, gradient norm, ROUGE-L, perplexity
+

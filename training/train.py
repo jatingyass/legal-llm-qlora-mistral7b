@@ -180,7 +180,7 @@ def run_training(
     # Init W&B
     if os.getenv("WANDB_API_KEY"):
         wandb.init(
-            project=os.getenv("WANDB_PROJECT", "legal-llm-finetune"),
+            project=os.getenv("WANDB_PROJECT", "legal-llm-qlora-mistral7b"),
             name=run_name,
             config={
                 "base_model": model_name,
