@@ -111,20 +111,3 @@ Domains: Contract · Tort · Criminal · Constitutional · Corporate · IP · Em
 Training tracked at: `wandb.ai/your-username/legal-llm-finetune`
 
 Tracked metrics: train/eval loss, learning rate, gradient norm, ROUGE-L, perplexity
-
-## Resume Bullets
-
-```
-• Fine-tuned Mistral-7B on 4,000+ legal QA pairs using QLoRA (r=16, 4-bit NF4),
-  achieving 31% perplexity reduction and 25% accuracy gain vs base model on
-  held-out legal benchmark
-
-• Designed multi-source legal dataset pipeline ingesting Pile of Law court opinions
-  + LegalBench reasoning tasks; built parent-child data format with domain metadata
-
-• Published LoRA adapter to HuggingFace Hub with auto-generated model card
-  containing quantified benchmarks; trained 0.086% of parameters on free Colab T4
-
-• Implemented RAGAS-style evaluation suite: perplexity, ROUGE-L, BERTScore F1,
-  and keyword-based legal accuracy — tracked before/after on held-out test set
-```
